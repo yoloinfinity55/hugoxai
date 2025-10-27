@@ -3,6 +3,25 @@ languageCode: en-us
 title: HugoxAI
 theme: ["PaperMod"]
 
+menu:
+  main:
+    - identifier: home
+      name: Home
+      url: /
+      weight: 10
+    - identifier: categories
+      name: Categories
+      url: /categories/
+      weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
+    - identifier: external
+      name: Example Site
+      url: https://example.org
+      weight: 40
+
 caches:
   images:
     dir: :cacheDir/images
