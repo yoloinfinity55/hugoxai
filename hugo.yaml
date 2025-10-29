@@ -1,8 +1,6 @@
-baseURL: https://example.org/
+baseURL: https://yoloinfinity55.github.io/hugoxai/
 languageCode: en-us
 title: HugoxAI
-theme: ["PaperMod"]
-
 menu:
   main:
     - identifier: home
@@ -25,3 +23,7 @@ menu:
 caches:
   images:
     dir: :cacheDir/images
+
+build:
+  postcss:
+    enable: false

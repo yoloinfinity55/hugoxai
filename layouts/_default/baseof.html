@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}">
+<head>
+    {{ partial "head.html" . }}
+</head>
+<body class="">
+    {{ partial "nav.html" . }}
+    <main class="">
+        {{ block "main" . }}{{ end }}
+    </main>
+</body>
+</html>
