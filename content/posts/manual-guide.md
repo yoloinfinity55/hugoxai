@@ -10,7 +10,8 @@ This guide provides a comprehensive overview of the project, its structure, and 
 ## Project Structure
 The project follows a standard Hugo blog structure. Key directories include:
 - `content/posts/`: Contains all blog posts written in Markdown.
-- `themes/PaperMod/`: The theme used for the blog.
+- `layouts/`: Contains custom HTML layouts for the blog.
+- `assets/css/`: Contains custom CSS files for styling.
 - `hugo.yaml`: Main configuration file for the Hugo site.
 
 ## How to Create a New Blog Post

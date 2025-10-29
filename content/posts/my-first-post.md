@@ -6,8 +6,10 @@ title: 'My First Post'
 
 ## Introduction
 
-### update for test github deploy
+Welcome to HugoxAI, a platform for sharing knowledge and insights on static site generation and web development. This is our first blog post!
+
+In this blog, we'll cover topics related to Hugo, AI-integrated web development, and more.
 
 This is the **bold** text, and this is the *emphasized* text.
 
-Visit the [HugoxAi](https://gohugo.io) website!
+Visit the [Hugo](https://gohugo.io) website for more information on static site generators.
